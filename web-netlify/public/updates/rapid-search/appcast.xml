@@ -3,6 +3,17 @@
     <channel>
         <title>Rapid Search</title>
         <item>
+            <title>1.0.7</title>
+            <pubDate>Sun, 13 Dec 2026 18:44:48 +0900</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[Rapid Search 1.0.7 adds an instant calculator in the search field. Supports arithmetic precedence, nested parentheses, negative numbers, and decimals. Press Return to copy the result.
+]]></description>
+            <enclosure url="https://github.com/brainok/rapid-search-mac-release/releases/download/v1.0.7/Rapid.Search.dmg" length="3446252" type="application/octet-stream" sparkle:edSignature="MVo8DrK3YzCvpOyw2qITq46EwCa0jNcCMDptZZkBXf/1jdqAdIMsxunHLsIr6ZYoIJF4BaeOhlycvgs9yu33AA=="/>
+        </item>
+        <item>
             <title>1.0.6</title>
             <pubDate>Sun, 27 Sep 2026 10:19:41 +0900</pubDate>
             <sparkle:version>14</sparkle:version>
