@@ -3,6 +3,26 @@
     <channel>
         <title>Rapid Search</title>
         <item>
+            <title>1.0.9</title>
+            <pubDate>Sat, 26 Dec 2026 01:01:32 +0900</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/brainok/rapid-search-mac-release/releases/download/v1.0.9/Rapid.Search.dmg" length="3455135" type="application/octet-stream" sparkle:edSignature="IPXLwcG8dRM4pEswNroiojxoJCbVt+oGpSi5A8YRFj0hW1bKlvakjGJyYFy/sFcw1o33thlW/cksfBDcOKELDg=="/>
+        </item>
+        <item>
+            <title>1.0.8</title>
+            <pubDate>Sat, 26 Dec 2026 00:45:54 +0900</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[Rapid Search 1.0.8: Apps filter follows All; Korean application names and system apps are searchable; matching apps appear first.
+]]></description>
+            <enclosure url="https://github.com/brainok/rapid-search-mac-release/releases/download/v1.0.8/Rapid.Search.dmg" length="3453554" type="application/octet-stream" sparkle:edSignature="9BrIyHA4TKNxFRyM99l+C/I20VCI2427nnu0l1MKqHFuHC72r4MK1oOAuWNO6w/3vzEj3uE8m4TcDl87QRLRBw=="/>
+        </item>
+        <item>
             <title>1.0.7</title>
             <pubDate>Sun, 13 Dec 2026 18:44:48 +0900</pubDate>
             <sparkle:version>15</sparkle:version>
