@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Drive Sync</title>
+        <item>
+            <title>0.1.1</title>
+            <pubDate>Sat, 26 Dec 2026 10:05:14 +0900</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/brainok/google-drive-oneway-sync-mac-release/releases/download/v0.1.1/Drive.Sync.dmg" length="31726760" type="application/octet-stream" sparkle:edSignature="etlAl4CG1AQGPvmKjsYCNohz1WURcxcPc/zytK+7EBC1XZU1JDrmKY7Af0jDYA2uv9DjVOaEA0ikfHKhOVN6DA=="/>
+        </item>
+    </channel>
+</rss>
